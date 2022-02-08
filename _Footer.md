@@ -1,0 +1,3 @@
+`</ul>
+<p></p><h2>Related news</h2><p></p><p></p><div><ul style="text-align: left;"><li><a href="https://www.satoshiz.org/2022/01/how-to-use-gifa-exchange-to-trade-crypto.html" target="_blank">How To Use GIFA Exchange To Trade Crypto?</a></li><li><a href="https://www.satoshiz.org/2022/01/top-10-gifa-token-whales.html" target="_blank">Top 10 GIFA Token Whales Revealed.</a></li><li><a href="https://www.satoshiz.org/2022/01/5-reasons-why-you-should-buy-gifa-token.html" target="_blank">5 Reasons Why You Should Buy GIFA Token In 2022</a>.</li><li><a href="https://www.satoshiz.org/2021/12/how-to-trade-with-gifa-token-exchange.html" target="_blank">How To Trade With GIFA Token Exchange</a>.</li></ul></div>
+<p>`
