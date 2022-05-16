@@ -1,5 +1,3 @@
-Welcome to the What-is-GIFA-Token wiki!
-
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml" xmlns="http://www.w3.org/1999/xhtml">
